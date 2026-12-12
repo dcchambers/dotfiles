@@ -9,6 +9,15 @@
 {
   // Zed UI/UX & General Config
 
+  "vim": {
+    "show_edit_predictions_in_normal_mode": false
+  },
+  "language_models": {
+    "opencode": {
+      "show_zen_models": false,
+      "show_go_models": true
+    }
+  },
   "cli_default_open_behavior": "new_window",
   "outline_panel": {
     "dock": "left"
@@ -17,6 +26,12 @@
     "dock": "left"
   },
   "agent": {
+    "default_model": {
+      "provider": "opencode",
+      "model": "go/glm-5.3",
+      "enable_thinking": true,
+      "effort": "high"
+    },
     "dock": "right",
     "favorite_models": [],
     "model_parameters": []
@@ -25,7 +40,8 @@
     "dock": "left"
   },
   "edit_predictions": {
-    "mode": "subtle",
+    "provider": "copilot",
+    "mode": "eager",
   },
   "ui_font_size": 16,
   "buffer_font_size": 16,
