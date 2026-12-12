@@ -62,13 +62,7 @@ export EDITOR=/opt/homebrew/bin/nvim
 # set GPG_TTY to sign git commits.
 export GPG_TTY=$(tty)
 
-# Node (NVM)
-# Use recommended nvm installed instead of homebrew (https://github.com/nvm-sh/nvm#installing-and-updating)
-#export NVM_DIR="$HOME/.nvm"
-#[ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"  # This loads nvm
-#[ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"  # This loads nvm bash_completion
-export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || printf %s "${XDG_CONFIG_HOME}/nvm")"
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm
+# Node is managed by mise, activated in ~/.bashrc.
 
 # Orbstack
 source ~/.orbstack/shell/init.bash 2>/dev/null || :

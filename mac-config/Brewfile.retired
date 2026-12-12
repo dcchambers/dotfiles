@@ -70,7 +70,7 @@ brew "neofetch"                  # Deprecated
 brew "newsboat"                  # Terminal-based RSS reader
 brew "nmap"
 brew "nnn"
-brew "node"                      # Use mise or nvm
+brew "node"                      # Use mise
 brew "numbat"
 brew "pass"                      # https://www.passwordstore.org/
 brew "plantuml"
