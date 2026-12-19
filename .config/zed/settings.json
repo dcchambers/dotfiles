@@ -28,7 +28,7 @@
   "agent": {
     "default_model": {
       "provider": "opencode",
-      "model": "go/glm-5.3",
+      "model": "go/deepseek-v4.1-flash",
       "enable_thinking": true,
       "effort": "high"
     },
