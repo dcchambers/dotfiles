@@ -4,6 +4,8 @@
 
 DOTFILE_DIR=$HOME/Code/dotfiles
 
+mkdir -p ~/.claude
+mkdir -p ~/.codex
 mkdir -p ~/.config
 mkdir -p ~/.config/gh
 mkdir -p ~/.config/ghostty
@@ -38,6 +40,9 @@ ln -sv $DOTFILE_DIR/.config/lazyvim/stylua.toml                   ~/.config/nvim
 ln -sv $DOTFILE_DIR/.config/notekeeper/noterc                     ~/.config/notekeeper/noterc
 ln -sv $DOTFILE_DIR/.config/opencode/cli.json                     ~/.config/opencode/cli.json
 ln -sv $DOTFILE_DIR/.config/opencode/opencode.jsonc               ~/.config/opencode/opencode.jsonc
+ln -sv $DOTFILE_DIR/agents/AGENTS.md                              ~/.config/opencode/AGENTS.md
+ln -sv $DOTFILE_DIR/agents/AGENTS.md                              ~/.codex/AGENTS.md
+ln -sv $DOTFILE_DIR/agents/AGENTS.md                              ~/.claude/CLAUDE.md
 ln -sv $DOTFILE_DIR/.config/zed/settings.json                     ~/.config/zed/settings.json
 ln -sv $DOTFILE_DIR/.gitconfig-public                             ~/.gitconfig-public
 ln -sv $DOTFILE_DIR/.gnupg/gpg-agent.conf                         ~/.gnupg/gpg-agent.conf
