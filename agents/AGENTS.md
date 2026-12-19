@@ -25,8 +25,10 @@ In additition to standard unix tools you would expect to find in Linux or MacOS,
 - `hey` - HEY CLI
 - `obsidian` - Obsidian CLI
 - `op` - 1Password CLI
+- `wt` - Worktrunk CLI for managing git worktrees.
 
 ## Installing Software
 
 - Install most system-wide packages/applications with Homebrew on MacOS
+  - Only install from homebrew-core/homebrew-cask. If you want to install from a third-party repository, ask for permission first.
 - Install most programming langauges, runtimes, and tools with Mise.
