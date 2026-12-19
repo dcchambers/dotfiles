@@ -7,11 +7,14 @@
     "wrap": "word"
   },
   "session": {
-    "sidebar": "auto",
+    "sidebar": "hide",
     "scrollbar": false,
-    "thinking": "show",
+    "thinking": "hide",
     "tps": true
   },
   "animations": true,
+  "keybinds": {
+    "session.toggle.thinking": "<leader>h"
+  },
   "plugins": ["./herdr-opencode"]
 }
