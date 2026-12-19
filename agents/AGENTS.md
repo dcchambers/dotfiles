@@ -12,5 +12,11 @@ In additition to standard unix tools you would expect to find in Linux or MacOS,
 
 - `basecamp` - Basecamp CLI
 - `gh` - GitHub CLI
+- `hey` - HEY CLI
 - `obsidian` - Obsidian CLI
 - `op` - 1Password CLI
+
+## Installing Software
+
+- Install most system-wide packages/applications with Homebrew on MacOS
+- Install most programming langauges, runtimes, and tools with Mise.
