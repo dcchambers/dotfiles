@@ -120,6 +120,7 @@ cask "db-browser-for-sqlite"
 cask "ghostty@tip"                   # https://ghostty.org/
 cask "gitify"                        # https://gitify.io/
 cask "httpie"
+cask "opencode-desktop"              # https://opencode.ai/
 cask "orbstack"                      # https://orbstack.dev/
 cask "rapidapi"
 cask "visual-studio-code"
