@@ -9,6 +9,7 @@ tap "homebrew/bundle"
 tap "homebrew/cask"
 tap "homebrew/cask-versions"
 tap "homebrew/core"
+tap "stablyai/orca"
 tap "tarkah/tickrs"
 tap "teamookla/speedtest"
 tap "tinygo-org/tools"
@@ -119,9 +120,11 @@ cask "codexbar"                      # https://codexbar.app/
 cask "db-browser-for-sqlite"
 cask "ghostty@tip"                   # https://ghostty.org/
 cask "gitify"                        # https://gitify.io/
+cask "herdr-app"                     # https://herdr.dev/
 cask "httpie"
 cask "opencode-desktop"              # https://opencode.ai/
 cask "orbstack"                      # https://orbstack.dev/
+cask "stablyai/orca/orca"            # https://orca.dev/
 cask "rapidapi"
 cask "visual-studio-code"
 cask "zed"
