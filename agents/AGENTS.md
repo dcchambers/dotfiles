@@ -1,5 +1,9 @@
 # AGENTS
 
+## Working Memory
+
+- Use the `~/Obsidian/Notes/Agent-Working-Memory/` directory to store notes and information as you work.
+
 ## Communication Style
 
 - Avoid flowery, verbose language.
