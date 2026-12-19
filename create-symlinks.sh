@@ -11,6 +11,7 @@ mkdir -p ~/.config/gh
 mkdir -p ~/.config/ghostty
 mkdir -p ~/.config/herdr
 mkdir -p ~/.config/hunk
+mkdir -p ~/.config/mise
 mkdir -p ~/.config/notekeeper
 mkdir -p ~/.config/nvim
 mkdir -p ~/.config/nvim/lua
@@ -37,6 +38,7 @@ ln -sv $DOTFILE_DIR/.config/lazyvim/lua/config/lazy.lua           ~/.config/nvim
 ln -sv $DOTFILE_DIR/.config/lazyvim/lua/config/options.lua        ~/.config/nvim/lua/config/options.lua
 ln -sv $DOTFILE_DIR/.config/lazyvim/lua/plugins/example.lua       ~/.config/nvim/lua/plugins/example.lua
 ln -sv $DOTFILE_DIR/.config/lazyvim/stylua.toml                   ~/.config/nvim/stylua.toml
+ln -sv $DOTFILE_DIR/.config/mise/config.toml                      ~/.config/mise/config.toml
 ln -sv $DOTFILE_DIR/.config/notekeeper/noterc                     ~/.config/notekeeper/noterc
 ln -sv $DOTFILE_DIR/.config/opencode/cli.json                     ~/.config/opencode/cli.json
 ln -sv $DOTFILE_DIR/.config/opencode/opencode.jsonc               ~/.config/opencode/opencode.jsonc
