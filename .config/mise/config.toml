@@ -5,3 +5,4 @@ idiomatic_version_file_enable_tools = ["ruby"]
 "github:basecamp/hey-cli" = "latest"
 node = "22"
 python = "3.15"
+ruby = "latest"
