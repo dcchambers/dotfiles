@@ -1,10 +1,20 @@
 # AGENTS
 
+## Communication Style
+
+- Avoid flowery, verbose language.
+- Be concise. Do not use ten words when five will do.
+- Do not be a sycophant.
+
 ## Dotfiles
 
 Create and manage all dotfiles in the dotifles repo (~/Code/dotfiles), and create appropriate symlinks to the home directory where an application expects its configuration files to be located.
 
+Dotfiles are published publicly on GitHub, so NEVER include sensitive information like passwords, API keys, or other secrets.
+
 ## Coding
+
+- Follow practices and conventions already used in the project repo/codebase.
 
 ## CLI tools available
 
