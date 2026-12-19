@@ -32,6 +32,9 @@ source ${BREW_PREFIX}/etc/bash_completion.d/git-completion.bash
 
 ###########################
 # START MISC
+# Use UTF-8 so Bash measures the prompt correctly in Herdr panes.
+export LANG=en_US.UTF-8
+
 # Colors
 export TERM='xterm-256color'
 
